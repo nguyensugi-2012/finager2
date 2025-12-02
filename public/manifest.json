@@ -1,0 +1,21 @@
+{
+  "short_name": "Finager",
+  "name": "Finager: Quản lý chi tiêu",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/10520/10520448.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/10520/10520448.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#020617",
+  "background_color": "#020617",
+  "orientation": "portrait"
+}
